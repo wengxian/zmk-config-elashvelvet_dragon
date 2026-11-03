@@ -59,7 +59,7 @@ static zmk_keymap_layer_id_t typing_layer(void) {
             return id;
         }
     }
-    return VELVET_LAYER_CMKDH;
+    return VELVET_LAYER_QWERTY;
 }
 #endif
 
