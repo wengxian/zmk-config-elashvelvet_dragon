@@ -26,7 +26,7 @@ layers:
   - O
   - P
   - {t: '`', s: '~'}
-  - {t: '$$mdi:backspace-outline$$', type: backspace}
+  - {t: '$$mdi:backspace-outline$$', h: SYMBOL}
   - {t: A, h: LGUI}
   - {t: S, h: '$$mdi:apple-keyboard-option$$'}
   - {t: D, h: '$$mdi:apple-keyboard-control$$'}
@@ -212,7 +212,7 @@ layers:
   - {t: ']', s: '}'}
   - '|'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -244,7 +244,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {type: held alternate}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -401,28 +401,28 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - $$mdi:volume-plus$$
-  - MUTE
+  - $$mdi:volume-mute$$
   - $$mdi:volume-minus$$
+  - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - $$mdi:volume-minus$$
   - $$mdi:volume-mute$$
   - $$mdi:volume-plus$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - $$mdi:download-circle$$
   - $$mdi:skip-forward$$
   - $$mdi:play-pause$$
   - $$mdi:skip-backward$$
+  - {t: '$$mdi:backup-restore$$', type: bootloader}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: '$$mdi:backup-restore$$', type: bootloader}
   - $$mdi:skip-backward$$
   - $$mdi:play-pause$$
   - $$mdi:skip-forward$$
-  - {t: ▽, type: trans}
+  - $$mdi:download-circle$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -629,11 +629,5 @@ combos:
   k: {t: MEDIA, h: to}
 - p: [19, 45]
   k: $$mdi:bluetooth-off$$
-- p: [21, 47]
-  k: {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
 - p: [24, 50]
   k: BT CLR ALL
-- p: [19, 24]
-  k: {t: '$$mdi:backup-restore$$', type: bootloader}
-- p: [45, 50]
-  k: $$mdi:download-circle$$
