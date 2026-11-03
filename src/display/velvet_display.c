@@ -192,8 +192,8 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
         // heart(pixels, 138, 23 + ((frame & 1u) ? 1 : 0), 1);
         // text(pixels, 86, 39, "hi :3", 2);
         // heart(pixels, 118, 59, 1);
-        text(pixels, 76, 19, "WENG", 1);
-        text(pixels, 76, 31, "COFFEE", 2);
+        text(pixels, 76, 19, "KEEP ON", 1);
+        text(pixels, 76, 31, "LUCKIN", 2);
         box(pixels, 76, 49, 80, 1);
         text(pixels, 76, 55, "VELET KEYBOARD", 1);
     }
