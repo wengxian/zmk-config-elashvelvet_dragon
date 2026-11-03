@@ -7,6 +7,7 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
+
 #include "velvet-layers.h"
 #include "velvet-pointer.dtsi"
 
@@ -100,24 +101,9 @@
             key-positions = <19 45>;
         };
 
-        combo_out_tog {
-            bindings = <&out OUT_TOG>;
-            key-positions = <21 47>;
-        };
-
         combo_bt_clear_all {
             bindings = <&bt BT_CLR_ALL>;
             key-positions = <24 50>;
-        };
-
-        combo_sys_reset {
-            bindings = <&sys_reset>;
-            key-positions = <19 24>;
-        };
-
-        combo_bootloader {
-            bindings = <&bootloader>;
-            key-positions = <45 50>;
         };
     };
 
@@ -236,11 +222,11 @@
 
         qwerty_layer {
             bindings = <
-&kp ESC    &kp N1        &kp N2        &kp N3         &kp N4         &kp N5                     &kp N6       &kp N7         &kp N8         &kp N9        &kp N0           &kp BSPC
-&kp ESC    &kp Q         &kp W         &kp E          &kp R          &kp T        &macro_pvtab  &kp Y        &kp U          &kp I          &kp O         &kp P            &kp GRAVE
-&kp BSPC   &hrml LGUI A  &hrml LALT S  &hrml LCTRL D  &hrml LSHFT F  &kp G        &kp C_MUTE    &kp H        &hrmr LSHFT J  &hrmr LCTRL K  &hrmr LALT L  &hrmr LGUI APOS  &kp ENTER
-&kp LSHFT  &kp Z         &kp X         &kp C          &kp V          &kp B        &macro_nxtab  &kp N        &kp M          &kp COMMA      &kp PERIOD    &kp SLASH        &kp SEMI
-           &kp LGUI      &kp LCTRL     &ltkp 7 DEL    &ltkp 4 SPACE  &ltkp 5 TAB                &ltkp 6 DEL  &ltkp 3 BSPC   &ltkp 5 INS    &mo 8         &mo 9
+&kp ESC        &kp N1        &kp N2        &kp N3         &kp N4         &kp N5                     &kp N6       &kp N7         &kp N8         &kp N9        &kp N0           &kp BSPC
+&kp ESC        &kp Q         &kp W         &kp E          &kp R          &kp T        &macro_pvtab  &kp Y        &kp U          &kp I          &kp O         &kp P            &kp GRAVE
+&&ltkp 3 BSPC  &hrml LGUI A  &hrml LALT S  &hrml LCTRL D  &hrml LSHFT F  &kp G        &kp C_MUTE    &kp H        &hrmr LSHFT J  &hrmr LCTRL K  &hrmr LALT L  &hrmr LGUI APOS  &kp ENTER
+&kp LSHFT      &kp Z         &kp X         &kp C          &kp V          &kp B        &macro_nxtab  &kp N        &kp M          &kp COMMA      &kp PERIOD    &kp SLASH        &kp SEMI
+               &kp LGUI      &kp LCTRL     &ltkp 7 DEL    &ltkp 4 SPACE  &ltkp 5 TAB                &ltkp 6 DEL  &ltkp 3 BSPC   &ltkp 5 INS    &mo 8         &mo 9
             >;
 
             label = "QWERTY";
@@ -316,8 +302,8 @@
             bindings = <
 &trans  &trans        &trans        &trans            &trans        &trans                &trans        &trans        &trans            &trans        &trans        &trans
 &trans  &bt BT_SEL 4  &bt BT_SEL 3  &bt BT_SEL 2      &bt BT_SEL 1  &bt BT_SEL 0  &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2      &bt BT_SEL 3  &bt BT_SEL 4  &trans
-&trans  &trans        &kp C_VOL_UP  &kp K_MUTE        &kp C_VOL_DN  &trans        &trans  &trans        &kp C_VOL_DN  &kp C_MUTE        &kp C_VOL_UP  &trans        &trans
-&trans  &trans        &kp C_NEXT    &kp C_PLAY_PAUSE  &kp C_PREV    &trans        &trans  &trans        &kp C_PREV    &kp C_PLAY_PAUSE  &kp C_NEXT    &trans        &trans
+&trans  &trans        &kp C_VOL_UP  &kp C_MUTE        &kp C_VOL_DN  &out OUT_TOG  &trans  &out OUT_TOG  &kp C_VOL_DN  &kp C_MUTE        &kp C_VOL_UP  &trans        &trans
+&trans  &bootloader   &kp C_NEXT    &kp C_PLAY_PAUSE  &kp C_PREV    &sys_reset    &trans  &sys_reset    &kp C_PREV    &kp C_PLAY_PAUSE  &kp C_NEXT    &bootloader   &trans
         &trans        &trans        &trans            &trans        &trans                &trans        &trans        &trans            &trans        &trans
             >;
 
