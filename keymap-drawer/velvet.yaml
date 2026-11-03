@@ -542,6 +542,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - '&mkp MB4'
+  - '&mkp MB5'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -551,11 +553,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&mkp LCLK'
+  - '&mkp LMLK'
+  - '&mkp LRLK'
   - {type: held}
   - {t: ▽, type: trans}
   PRECISION:
@@ -604,7 +604,8 @@ layers:
   - {t: ▽, type: trans}
   - {type: held alternate}
   - {t: ▽, type: trans}
-  - {type: held alternate}
+  - {t: '&mkp MB4', type: held alternate}
+  - '&mkp MB5'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -614,10 +615,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&mkp LCLK'
+  - '&mkp LMLK'
+  - '&mkp LRLK'
   - {t: ▽, type: trans}
   - {type: held}
 combos:
