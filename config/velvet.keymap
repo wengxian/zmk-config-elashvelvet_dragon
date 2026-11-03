@@ -87,7 +87,7 @@
 
         combo_mouse {
             bindings = <&tog 2>;
-            key-positions = <15 41>;
+            key-positions = <59 60>;
         };
 
         combo_media {
