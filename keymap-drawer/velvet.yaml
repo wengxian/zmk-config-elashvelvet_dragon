@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: velvet}
 layers:
-  BASE:
+  QWERTY:
   - Esc
   - {t: '1', s: '!'}
   - {t: '2', s: '@'}
@@ -56,10 +56,10 @@ layers:
   - $$mdi:apple-keyboard-control$$
   - {t: '$$mdi:backspace-reverse$$', h: FKEY}
   - {t: '$$mdi:keyboard-space$$', h: NAVI}
-  - {t: '$$mdi:keyboard-tab$$', h: DIGIT}
+  - {t: '$$mdi:keyboard-tab$$', h: NUMBER}
   - {t: '$$mdi:backspace-reverse$$', h: MEDIA}
-  - {t: '$$mdi:backspace-outline$$', h: SYMB}
-  - {t: INS, h: MOUSE}
+  - {t: '$$mdi:backspace-outline$$', h: SYMBOL}
+  - {t: INS, h: NUMBER}
   - {t: '-', s: _}
   - {t: '=', s: +}
   GAME:
@@ -118,9 +118,9 @@ layers:
   - $$mdi:apple-keyboard-control$$
   - {t: '$$mdi:backspace-reverse$$', h: NAVI}
   - $$mdi:keyboard-space$$
-  - {t: '$$mdi:keyboard-tab$$', h: DIGIT}
+  - {t: '$$mdi:keyboard-tab$$', h: NUMBER}
   - {t: '$$mdi:backspace-reverse$$', h: MEDIA}
-  - {t: '$$mdi:backspace-outline$$', h: SYMB}
+  - {t: '$$mdi:backspace-outline$$', h: SYMBOL}
   - {t: INS, h: FKEY}
   - {t: '-', s: _}
   - {t: '=', s: +}
@@ -183,10 +183,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SYMB:
+  - {t: ▽, type: trans}
+  SYMBOL:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -310,7 +310,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  DIGIT:
+  NUMBER:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -369,7 +369,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held alternate}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   MEDIA:
