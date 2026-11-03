@@ -15,7 +15,6 @@
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 25
 
 &mmv_input_listener { input-processors = <&zip_xy_scaler 2 1>; };
-
 &msc_input_listener { input-processors = <&zip_scroll_scaler 2 1>; };
 
 &msc {
@@ -224,7 +223,7 @@
             bindings = <
 &kp ESC       &kp N1        &kp N2        &kp N3         &kp N4         &kp N5                     &kp N6       &kp N7         &kp N8         &kp N9        &kp N0           &kp BSPC
 &kp ESC       &kp Q         &kp W         &kp E          &kp R          &kp T        &macro_pvtab  &kp Y        &kp U          &kp I          &kp O         &kp P            &kp GRAVE
-&ltkp 3 BSPC  &hrml LGUI A  &hrml LALT S  &hrml LCTRL D  &hrml LSHFT F  &kp G        &kp C_MUTE    &kp H        &hrmr LSHFT J  &hrmr LCTRL K  &hrmr LALT L  &hrmr LGUI APOS  &kp ENTER
+&ltkp 2 BSPC  &hrml LGUI A  &hrml LALT S  &hrml LCTRL D  &hrml LSHFT F  &kp G        &kp C_MUTE    &kp H        &hrmr LSHFT J  &hrmr LCTRL K  &hrmr LALT L  &hrmr LGUI APOS  &kp ENTER
 &kp LSHFT     &kp Z         &kp X         &kp C          &kp V          &kp B        &macro_nxtab  &kp N        &kp M          &kp COMMA      &kp PERIOD    &kp SLASH        &kp SEMI
               &kp LGUI      &kp LCTRL     &ltkp 7 DEL    &ltkp 4 SPACE  &ltkp 5 TAB                &ltkp 6 DEL  &ltkp 3 BSPC   &ltkp 5 INS    &mo 8         &mo 9
             >;
@@ -250,8 +249,8 @@
             bindings = <
 &trans  &trans  &trans     &trans     &trans     &trans          &trans     &trans     &trans     &trans     &trans  &trans
 &trans  &trans  &mkp MB4   &trans     &mkp MB5   &trans  &trans  &trans     &mkp MB4   &trans     &mkp MB5   &trans  &trans
-&trans  &trans  &mkp RCLK  &mkp MCLK  &mkp LCLK  &mo 8   &trans  &mo 8      &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans  &trans
-&trans  &trans  &trans     &trans     &trans     &mo 9   &trans  &mo 9      &trans     &trans     &trans     &trans  &trans
+&trans  &trans  &mkp RCLK  &mkp MCLK  &mkp LCLK  &mo 8   &trans  &trans     &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans  &trans
+&trans  &trans  &trans     &trans     &trans     &mo 9   &trans  &trans     &trans     &trans     &trans     &trans  &trans
         &trans  &trans     &trans     &trans     &trans          &mkp LCLK  &trans     &trans     &trans     &trans
             >;
 
