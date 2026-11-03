@@ -1,68 +1,6 @@
 layout: {zmk_keyboard: velvet}
 layers:
-  CMKDH:
-  - {t: '`', s: '~'}
-  - {t: '1', s: '!'}
-  - {t: '2', s: '@'}
-  - {t: '3', s: '#'}
-  - {t: '4', s: $}
-  - {t: '5', s: '%'}
-  - {t: '6', s: ^}
-  - {t: '7', s: '&'}
-  - {t: '8', s: '*'}
-  - {t: '9', s: (}
-  - {t: '0', s: )}
-  - Gui+$$mdi:backspace-reverse$$
-  - Esc
-  - Q
-  - W
-  - F
-  - P
-  - B
-  - NEXT
-  - J
-  - L
-  - U
-  - Y
-  - {t: ;, s: ':'}
-  - {t: '$$mdi:backspace-outline$$', type: backspace}
-  - $$mdi:keyboard-tab$$
-  - {t: A, h: Cmd}
-  - {t: R, h: Option}
-  - {t: S, h: Ctrl}
-  - {t: T, h: Shift}
-  - G
-  - {t: GAMING, h: to}
-  - M
-  - {t: N, h: Shift}
-  - {t: E, h: Ctrl}
-  - {t: I, h: Option}
-  - {t: O, h: Cmd}
-  - {t: '''', s: '"'}
-  - {t: '=', s: +}
-  - Z
-  - X
-  - C
-  - D
-  - V
-  - PREV
-  - K
-  - H
-  - {t: ',', s: <}
-  - {t: ., s: '>'}
-  - {t: /, s: '?'}
-  - {t: '-', s: _}
-  - '&mkp LCLK'
-  - '&mkp RCLK'
-  - {t: Delete, h: WM}
-  - SYMNUM
-  - $$mdi:keyboard-space$$
-  - {t: '$$mdi:keyboard-return$$', type: enter}
-  - FN
-  - $$mdi:apple-keyboard-caps$$
-  - $$mdi:arrow-left$$
-  - $$mdi:arrow-right$$
-  GAMING:
+  BASE:
   - Esc
   - {t: '1', s: '!'}
   - {t: '2', s: '@'}
@@ -76,178 +14,116 @@ layers:
   - {t: '0', s: )}
   - {t: '$$mdi:backspace-outline$$', type: backspace}
   - Esc
-  - {t: '1', s: '!'}
-  - {t: '2', s: '@'}
-  - {t: '3', s: '#'}
-  - {t: '4', s: $}
-  - {t: '5', s: '%'}
-  - '&mkp RCLK'
-  - {type: none}
-  - {type: none}
-  - $$mdi:arrow-up$$
-  - {type: none}
-  - {type: none}
-  - {t: '$$mdi:backspace-outline$$', type: backspace}
-  - $$mdi:keyboard-tab$$
   - Q
   - W
   - E
   - R
   - T
-  - '&mkp MCLK'
-  - {type: none}
-  - $$mdi:arrow-left$$
-  - $$mdi:arrow-down$$
-  - $$mdi:arrow-right$$
-  - {type: none}
-  - {type: none}
+  - '&macro_pvtab'
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: '`', s: '~'}
+  - {t: '$$mdi:backspace-outline$$', type: backspace}
+  - {t: A, h: LGUI}
+  - {t: S, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: D, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: F, h: '$$mdi:apple-keyboard-shift$$'}
+  - G
+  - $$mdi:volume-mute$$
+  - H
+  - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: K, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: L, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: ;, h: LGUI, s: ':'}
+  - ''''
+  - $$mdi:apple-keyboard-shift$$
+  - Z
+  - X
+  - C
+  - V
   - B
+  - '&macro_nxtab'
+  - N
+  - M
+  - {t: ',', s: <}
+  - {t: ., s: '>'}
+  - {t: /, s: '?'}
+  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - LGUI
+  - $$mdi:apple-keyboard-control$$
+  - {t: '$$mdi:backspace-reverse$$', h: FKEY}
+  - {t: '$$mdi:keyboard-space$$', h: NAVI}
+  - {t: '$$mdi:keyboard-tab$$', h: DIGIT}
+  - {t: '$$mdi:backspace-reverse$$', h: MEDIA}
+  - {t: '$$mdi:backspace-outline$$', h: SYMB}
+  - {t: INS, h: MOUSE}
+  - {t: '-', s: _}
+  - {t: '=', s: +}
+  GAME:
+  - Esc
+  - {t: '1', s: '!'}
+  - {t: '2', s: '@'}
+  - {t: '3', s: '#'}
+  - {t: '4', s: $}
+  - {t: '5', s: '%'}
+  - {t: '6', s: ^}
+  - {t: '7', s: '&'}
+  - {t: '8', s: '*'}
+  - {t: '9', s: (}
+  - {t: '0', s: )}
+  - {t: '$$mdi:backspace-outline$$', type: backspace}
+  - Esc
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - {t: ▽, type: trans}
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: '`', s: '~'}
+  - {t: '$$mdi:backspace-outline$$', type: backspace}
   - A
   - S
   - D
   - F
   - G
-  - '&mkp LCLK'
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - $$mdi:volume-mute$$
-  - $$mdi:play-pause$$
-  - $$mdi:apple-keyboard-control$$
-  - $$mdi:apple-keyboard-option$$
-  - $$mdi:keyboard-space$$
+  - {t: ▽, type: trans}
+  - H
+  - J
+  - K
+  - L
+  - {t: ;, s: ':'}
+  - ''''
+  - $$mdi:apple-keyboard-shift$$
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - {t: ▽, type: trans}
+  - N
+  - M
+  - {t: ',', s: <}
+  - {t: ., s: '>'}
+  - {t: /, s: '?'}
   - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {t: CMKDH, h: to}
-  - {t: CMKDH, h: to}
-  - SCROLL
-  - PRECISION
-  SYMNUM:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '~'
-  - Sft+!
-  - Sft+@
-  - Sft+#
-  - Sft+$
-  - Sft+%
-  - {t: ▽, type: trans}
-  - Sft+^
-  - Sft+&
-  - Sft+*
-  - '|'
-  - {t: \, s: '|'}
-  - {type: none}
-  - {t: '`', s: '~'}
-  - {t: '1', h: Cmd}
-  - {t: '2', h: Option}
-  - {t: '3', h: Ctrl}
-  - {t: '4', h: Shift}
-  - {t: '5', s: '%'}
-  - {t: ▽, type: trans}
-  - {t: '6', s: ^}
-  - {t: '7', h: Shift}
-  - {t: '8', h: Ctrl}
-  - {t: '9', h: Option}
-  - {t: '0', h: Cmd}
-  - {type: none}
-  - {type: none}
-  - {t: '=', h: +, s: +}
-  - {t: '[', s: '{'}
-  - '{'
-  - (
-  - '~'
-  - {t: ▽, type: trans}
-  - {t: '`', s: '~'}
-  - )
-  - '}'
-  - {t: ']', s: '}'}
-  - {t: '-', h: _, s: _}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: none}
-  - {type: held}
-  - {type: none}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  FN:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: none}
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - {t: ▽, type: trans}
-  - $$mdi:volume-mute$$
-  - $$mdi:volume-minus$$
-  - $$mdi:volume-plus$$
-  - $$mdi:play-pause$$
-  - $$mdi:play-pause$$
-  - {type: none}
-  - {type: none}
-  - {t: F6, h: Cmd}
-  - {t: F7, h: Option}
-  - {t: F8, h: Ctrl}
-  - {t: F9, h: Shift}
-  - F10
-  - {t: ▽, type: trans}
-  - $$mdi:arrow-left$$
-  - {t: ↓, h: Shift}
-  - {t: ↑, h: Ctrl}
-  - {t: →, h: Option}
-  - LGUI
-  - {type: none}
-  - {type: none}
-  - F11
-  - F12
-  - {type: none}
-  - {type: none}
-  - $$mdi:bluetooth-off$$
-  - {t: ▽, type: trans}
-  - {t: '$$mdi:bluetooth-connect$$', h: '1'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '2'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '3'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '4'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '5'}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - $$mdi:apple-keyboard-caps$$
-  - {type: none}
-  - {type: held}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - $$mdi:apple-keyboard-option$$
+  - $$mdi:apple-keyboard-control$$
+  - {t: '$$mdi:backspace-reverse$$', h: NAVI}
+  - $$mdi:keyboard-space$$
+  - {t: '$$mdi:keyboard-tab$$', h: DIGIT}
+  - {t: '$$mdi:backspace-reverse$$', h: MEDIA}
+  - {t: '$$mdi:backspace-outline$$', h: SYMB}
+  - {t: INS, h: FKEY}
+  - {t: '-', s: _}
+  - {t: '=', s: +}
   MOUSE:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -261,59 +137,118 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Esc
-  - $$mdi:download-circle$$
-  - '&mkp MB2'
-  - '&mmv MOVE_UP'
-  - '&mkp MB1'
-  - PRINTSCREEN
-  - {t: ▽, type: trans}
-  - '&mkp MCLK'
-  - '7'
-  - '8'
-  - '9'
-  - $$mdi:download-circle$$
-  - Ctl+Alt+$$mdi:backspace-reverse$$
-  - {type: none}
-  - '&msc SCRL_RIGHT'
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_RIGHT'
-  - '&msc SCRL_UP'
-  - {t: ▽, type: trans}
-  - '&mkp MB1'
-  - {t: '4', h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: '5', h: '$$mdi:apple-keyboard-control$$'}
-  - {t: '6', h: '$$mdi:apple-keyboard-option$$'}
-  - {t: '0', h: LGUI}
-  - {type: none}
-  - $$mdi:download-circle$$
-  - '&msc SCRL_LEFT'
-  - '&mkp MB4'
-  - '&mkp MCLK'
-  - '&mkp MB5'
-  - '&msc SCRL_DOWN'
-  - {t: ▽, type: trans}
-  - '&mkp MB2'
-  - '1'
-  - '2'
-  - '3'
-  - KP NUM
-  - $$mdi:download-circle$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: none}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {type: none}
-  - {type: none}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  SYMB:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '{'
+  - '}'
+  - {t: '[', s: '{'}
+  - {t: ']', s: '}'}
+  - '|'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '*'
+  - _
+  - (
+  - )
+  - {t: '=', s: +}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '!'
+  - '?'
+  - <
+  - '>'
+  - {t: \, s: '|'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  WM:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  NAVI:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -323,53 +258,242 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: none}
-  - {t: Sft+Gui+1, s: Sft+Gui+!}
-  - {t: Sft+Gui+2, s: Sft+Gui+@}
-  - {t: Sft+Gui+3, s: Sft+Gui+#}
-  - {t: Sft+Gui+4, s: Sft+Gui+$}
-  - {t: Sft+Gui+5, s: Sft+Gui+%}
-  - {t: ▽, type: trans}
-  - {t: Sft+Gui+6, s: Sft+Gui+^}
-  - {t: Sft+Gui+7, s: Sft+Gui+&}
-  - {t: Sft+Gui+8, s: Sft+Gui+*}
-  - {t: Sft+Gui+9, s: Sft+Gui+(}
-  - {t: Sft+Gui+0, s: Sft+Gui+)}
-  - {type: none}
-  - {type: none}
-  - {t: Gui+1, s: Gui+!}
-  - {t: Gui+2, s: Gui+@}
-  - {t: Gui+3, s: Gui+#}
-  - {t: Gui+4, s: Gui+$}
-  - {t: Gui+5, s: Gui+%}
-  - {t: ▽, type: trans}
-  - {t: Gui+6, s: Gui+^}
-  - {t: Gui+7, s: Gui+&}
-  - {t: Gui+8, s: Gui+*}
-  - {t: Gui+9, s: Gui+(}
-  - {t: Gui+0, s: Gui+)}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
+  - {t: ▽, type: trans}
+  - PG UP
+  - Home
+  - $$mdi:arrow-up$$
+  - End
+  - PG DN
+  - {t: ▽, type: trans}
+  - {t: '=', s: +}
+  - {t: '7', s: '&'}
+  - {t: '8', s: '*'}
+  - {t: '9', s: (}
+  - {t: '0', s: )}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&macro_sall'
+  - $$mdi:arrow-left$$
+  - $$mdi:arrow-down$$
+  - $$mdi:arrow-right$$
+  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - {t: ▽, type: trans}
+  - +
+  - {t: '4', h: '$$mdi:apple-keyboard-shift$$', s: $}
+  - {t: '5', h: '$$mdi:apple-keyboard-control$$', s: '%'}
+  - {t: '6', h: '$$mdi:apple-keyboard-option$$', s: ^}
+  - {t: '*', h: LGUI}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&macro_undo'
+  - '&macro_cut'
+  - '&macro_copy'
+  - '&macro_paste'
+  - '&macro_redo'
+  - {t: ▽, type: trans}
+  - {t: '-', s: _}
+  - {t: '1', s: '!'}
+  - {t: '2', s: '@'}
+  - {t: '3', s: '#'}
+  - {t: /, s: '?'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held alternate}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  DIGIT:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '=', s: +}
+  - {t: '7', s: '&'}
+  - {t: '8', s: '*'}
+  - {t: '9', s: (}
+  - {t: '0', s: )}
+  - {t: ▽, type: trans}
+  - PG UP
+  - Home
+  - $$mdi:arrow-up$$
+  - End
+  - PG DN
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '*', h: LGUI}
+  - {t: '4', h: '$$mdi:apple-keyboard-option$$', s: $}
+  - {t: '5', h: '$$mdi:apple-keyboard-control$$', s: '%'}
+  - {t: '6', h: '$$mdi:apple-keyboard-shift$$', s: ^}
+  - +
+  - {t: ▽, type: trans}
+  - '&key_repeat'
+  - $$mdi:arrow-left$$
+  - $$mdi:arrow-down$$
+  - $$mdi:arrow-right$$
+  - '&macro_sall'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: /, s: '?'}
+  - {t: '1', s: '!'}
+  - {t: '2', s: '@'}
+  - {t: '3', s: '#'}
+  - {t: '-', s: _}
+  - {t: ▽, type: trans}
+  - '&macro_undo'
+  - '&macro_cut'
+  - '&macro_copy'
+  - '&macro_paste'
+  - '&macro_redo'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  MEDIA:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '$$mdi:bluetooth-connect$$', h: '5'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '4'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '3'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '2'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '1'}
+  - {t: ▽, type: trans}
+  - {t: '$$mdi:bluetooth-connect$$', h: '1'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '2'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '3'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '4'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '5'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - $$mdi:volume-plus$$
+  - MUTE
+  - $$mdi:volume-minus$$
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - $$mdi:volume-minus$$
+  - $$mdi:volume-mute$$
+  - $$mdi:volume-plus$$
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - $$mdi:skip-forward$$
+  - $$mdi:play-pause$$
+  - $$mdi:skip-backward$$
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - $$mdi:skip-backward$$
+  - $$mdi:play-pause$$
+  - $$mdi:skip-forward$$
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  FKEY:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F12
+  - F7
+  - F8
+  - F9
+  - PSCRN
+  - {t: ▽, type: trans}
+  - APP
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - SLCK
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F11
+  - F4
+  - F5
+  - F6
+  - '&caps_word'
+  - {t: ▽, type: trans}
+  - GLOBE
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-option$$
+  - LGUI
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F10
+  - F1
+  - F2
+  - F3
+  - '&macro_new'
+  - {t: ▽, type: trans}
+  - PAUSE BREAK
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - CLCK
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held alternate}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   SCROLL:
@@ -432,7 +556,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   PRECISION:
   - {t: ▽, type: trans}
@@ -495,9 +619,21 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
 combos:
-- p: [0, 11]
+- p: [12, 38]
+  k: {t: GAME, h: to}
+- p: [15, 41]
+  k: {t: MOUSE, h: to}
+- p: [17, 43]
+  k: {t: MEDIA, h: to}
+- p: [19, 45]
+  k: $$mdi:bluetooth-off$$
+- p: [21, 47]
+  k: {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
+- p: [24, 50]
+  k: BT CLR ALL
+- p: [19, 24]
+  k: {t: '$$mdi:backup-restore$$', type: bootloader}
+- p: [45, 50]
   k: $$mdi:download-circle$$
-- p: [51, 52]
-  k: '&mkp MCLK'
