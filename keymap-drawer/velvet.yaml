@@ -60,8 +60,8 @@ layers:
   - {t: '$$mdi:backspace-reverse$$', h: MEDIA}
   - {t: '$$mdi:backspace-outline$$', h: SYMBOL}
   - {t: INS, h: NUMBER}
-  - {t: '-', s: _}
-  - {t: '=', s: +}
+  - SCROLL
+  - PRECISION
   GAME:
   - Esc
   - {t: '1', s: '!'}
@@ -556,7 +556,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   PRECISION:
   - {t: ▽, type: trans}
@@ -619,7 +619,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
 combos:
 - p: [12, 38]
   k: {t: GAME, h: to}
