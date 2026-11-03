@@ -156,45 +156,8 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
     box(pixels, 2, 12, 156, 1);
     dragon(pixels, frame);
 
-    // if (state->central) {
-    //     switch (state->transport) {
-    //     case VELVET_TRANSPORT_USB:
-    //         snprintf(value, sizeof(value), "USB%s", state->connected ? "" : " ?");
-    //         break;
-    //     case VELVET_TRANSPORT_BLE:
-    //         snprintf(value, sizeof(value), "BT%u%s", (unsigned)state->ble_profile + 1,
-    //                  state->connected ? "" : " ?");
-    //         break;
-    //     default:
-    //         snprintf(value, sizeof(value), "OFFLINE");
-    //         break;
-    //     }
-    //     text_right(pixels, 3, value);
-    //     text(pixels, 76, 19, "LAYER", 1);
-    //     size_t length = 0;
-    //     while (length < sizeof(state->layer_name) && state->layer_name[length]) {
-    //         char c = state->layer_name[length];
-    //         value[length++] = (c >= 'a' && c <= 'z') ? (char)(c - 'a' + 'A') : c;
-    //     }
-    //     value[length] = '\0';
-    //     if (!length) {
-    //         strcpy(value, "BASE");
-    //         length = 4;
-    //     }
-    //     text(pixels, 76, 31, value, length <= 6 ? 2 : 1);
-    //     box(pixels, 76, 49, 80, 1);
-    //     text(pixels, 76, 55,
-    //          state->pointer_mode == VELVET_POINTER_SCROLL ? "SCROLL"
-    //          : state->pointer_mode == VELVET_POINTER_PRECISE ? "PRECISE" : "POINTER", 1);
-    // } else {
-    //     text_right(pixels, 3, state->connected ? "LINK OK" : "NO LINK");
-    //     heart(pixels, 83, 20, 2);
-    //     heart(pixels, 138, 23 + ((frame & 1u) ? 1 : 0), 1);
-    //     text(pixels, 86, 39, "hi :3", 2);
-    //     heart(pixels, 118, 59, 1);
-    // }
-
-    switch (state->transport) {
+    if (state->central) {
+        switch (state->transport) {
         case VELVET_TRANSPORT_USB:
             snprintf(value, sizeof(value), "USB%s", state->connected ? "" : " ?");
             break;
@@ -205,21 +168,29 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
         default:
             snprintf(value, sizeof(value), "OFFLINE");
             break;
+        }
+        text_right(pixels, 3, value);
+        text(pixels, 76, 19, "LAYER", 1);
+        size_t length = 0;
+        while (length < sizeof(state->layer_name) && state->layer_name[length]) {
+            char c = state->layer_name[length];
+            value[length++] = (c >= 'a' && c <= 'z') ? (char)(c - 'a' + 'A') : c;
+        }
+        value[length] = '\0';
+        if (!length) {
+            strcpy(value, "BASE");
+            length = 4;
+        }
+        text(pixels, 76, 31, value, length <= 6 ? 2 : 1);
+        box(pixels, 76, 49, 80, 1);
+        text(pixels, 76, 55,
+             state->pointer_mode == VELVET_POINTER_SCROLL ? "SCROLL"
+             : state->pointer_mode == VELVET_POINTER_PRECISE ? "PRECISE" : "POINTER", 1);
+    } else {
+        text_right(pixels, 3, state->connected ? "LINK OK" : "NO LINK");
+        heart(pixels, 83, 20, 2);
+        heart(pixels, 138, 23 + ((frame & 1u) ? 1 : 0), 1);
+        text(pixels, 86, 39, "hi :3", 2);
+        heart(pixels, 118, 59, 1);
     }
-
-    text_right(pixels, 3, value);
-    text(pixels, 76, 19, "LAYER", 1);
-    size_t length = 0;
-    while (length < sizeof(state->layer_name) && state->layer_name[length]) {
-        char c = state->layer_name[length];
-        value[length++] = (c >= 'a' && c <= 'z') ? (char)(c - 'a' + 'A') : c;
-    }
-    value[length] = '\0';
-    if (!length) {
-        strcpy(value, "BASE");
-        length = 4;
-    }
-    text(pixels, 76, 31, value, length <= 6 ? 2 : 1);
-    box(pixels, 76, 49, 80, 1);
-    text(pixels, 76, 55, state->pointer_mode == VELVET_POINTER_SCROLL ? "SCROLL" : state->pointer_mode == VELVET_POINTER_PRECISE ? "PRECISE" : "POINTER", 1);
 }
