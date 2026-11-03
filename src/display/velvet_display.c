@@ -188,9 +188,10 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
              : state->pointer_mode == VELVET_POINTER_PRECISE ? "PRECISE" : "POINTER", 1);
     } else {
         text_right(pixels, 3, state->connected ? "LINK OK" : "NO LINK");
-        heart(pixels, 83, 20, 2);
-        heart(pixels, 138, 23 + ((frame & 1u) ? 1 : 0), 1);
-        text(pixels, 86, 39, "hi :3", 2);
-        heart(pixels, 118, 59, 1);
+        // heart(pixels, 83, 20, 2);
+        // heart(pixels, 138, 23 + ((frame & 1u) ? 1 : 0), 1);
+        // text(pixels, 86, 39, "hi :3", 2);
+        // heart(pixels, 118, 59, 1);
+        text(pixels, 76, 31, "VeletKB", 2);
     }
 }
