@@ -555,7 +555,7 @@ layers:
   - {t: ▽, type: trans}
   - '&mkp LCLK'
   - '&mkp MCLK'
-  - '&mkp RRLK'
+  - '&mkp RCLK'
   - {type: held}
   - {t: ▽, type: trans}
   PRECISION:
@@ -617,7 +617,7 @@ layers:
   - {t: ▽, type: trans}
   - '&mkp LCLK'
   - '&mkp MCLK'
-  - '&mkp RRLK'
+  - '&mkp RCLK'
   - {t: ▽, type: trans}
   - {type: held}
 combos:
