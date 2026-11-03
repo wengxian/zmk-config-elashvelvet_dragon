@@ -533,12 +533,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -867,12 +865,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -1200,12 +1196,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -1510,12 +1504,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -1836,12 +1828,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -2162,12 +2152,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -2478,12 +2466,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -2785,12 +2771,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -3089,12 +3073,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>
@@ -3393,12 +3375,10 @@ rect.held, rect.combo.held {
 </a><text x="28" y="186" class="combo hold">to</text>
 </g>
 <g class="combo combopos-1">
-<path d="M196,140 l0,-37" class="combo"/>
-<path d="M196,140 l0,37" class="combo"/>
-<rect rx="6" ry="6" x="182" y="127" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="854" y="246" width="28" height="26" class="combo"/>
 <a href="#MOUSE">
-<text x="196" y="140" class="combo tap layer-activator">MOUSE</text>
-</a><text x="196" y="151" class="combo hold">to</text>
+<text x="868" y="259" class="combo tap layer-activator">MOUSE</text>
+</a><text x="868" y="270" class="combo hold">to</text>
 </g>
 <g class="combo combopos-2">
 <path d="M308,154 l0,-37" class="combo"/>

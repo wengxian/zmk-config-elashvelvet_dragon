@@ -623,7 +623,7 @@ layers:
 combos:
 - p: [12, 38]
   k: {t: GAME, h: to}
-- p: [15, 41]
+- p: [59, 60]
   k: {t: MOUSE, h: to}
 - p: [17, 43]
   k: {t: MEDIA, h: to}
