@@ -344,7 +344,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans    &trans     &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans    &trans     &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB4   &mkp MB5  &trans     &trans  &trans  &trans
-        &trans  &trans  &trans  &trans  &trans          &mkp LCLK  &mkp LMLK &mkp LRLK  &trans  &trans
+        &trans  &trans  &trans  &trans  &trans          &mkp LCLK  &mkp MCLK &mkp RRLK  &trans  &trans
             >;
 
             display-name = "SCROLL";
@@ -357,7 +357,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans    &trans     &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans    &trans     &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB4   &mkp MB5  &trans     &trans  &trans  &trans
-        &trans  &trans  &trans  &trans  &trans          &mkp LCLK  &mkp LMLK &mkp LRLK  &trans  &trans
+        &trans  &trans  &trans  &trans  &trans          &mkp LCLK  &mkp MCLK &mkp RRLK  &trans  &trans
             >;
 
             display-name = "PRECISION";
