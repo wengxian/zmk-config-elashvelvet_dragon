@@ -241,16 +241,16 @@
     keymap {
         compatible = "zmk,keymap";
 
-        base_layer {
+        qwerty_layer {
             bindings = <
 &kp ESC    &kp N1        &kp N2        &kp N3         &kp N4         &kp N5                     &kp N6       &kp N7         &kp N8         &kp N9        &kp N0           &kp BSPC
 &kp ESC    &kp Q         &kp W         &kp E          &kp R          &kp T        &macro_pvtab  &kp Y        &kp U          &kp I          &kp O         &kp P            &kp GRAVE
 &kp BSPC   &hrml LGUI A  &hrml LALT S  &hrml LCTRL D  &hrml LSHFT F  &kp G        &kp C_MUTE    &kp H        &hrmr LSHFT J  &hrmr LCTRL K  &hrmr LALT L  &hrmr LGUI SEMI  &kp APOS
 &kp LSHFT  &kp Z         &kp X         &kp C          &kp V          &kp B        &macro_nxtab  &kp N        &kp M          &kp COMMA      &kp PERIOD    &kp SLASH        &kp ENTER
-           &kp LGUI      &kp LCTRL     &ltkp 7 DEL    &ltkp 4 SPACE  &ltkp 5 TAB                &ltkp 6 DEL  &ltkp 3 BSPC   &ltkp 2 INS    &kp MINUS     &kp EQUAL
+           &kp LGUI      &kp LCTRL     &ltkp 7 DEL    &ltkp 4 SPACE  &ltkp 5 TAB                &ltkp 6 DEL  &ltkp 3 BSPC   &ltkp 5 INS    &kp MINUS     &kp EQUAL
             >;
 
-            label = "BASE";
+            label = "QWERTY";
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
@@ -280,7 +280,7 @@
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
-        symb_layer {
+        symbols_layer {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans          &trans     &trans     &trans    &trans    &trans     &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LBRC   &kp RBRC   &kp LBKT  &kp RBKT  &kp PIPE   &trans
@@ -289,7 +289,7 @@
         &trans  &trans  &trans  &trans  &trans          &trans     &trans     &trans    &trans    &trans
             >;
 
-            display-name = "SYMB";
+            display-name = "SYMBOL";
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
@@ -306,7 +306,7 @@
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
-        digit_layer {
+        number_layer {
             bindings = <
 &trans  &trans            &trans         &trans          &trans          &trans             &trans       &trans      &trans       &trans        &trans       &trans
 &trans  &kp EQUAL         &kp N7         &kp N8          &kp N9          &kp N0     &trans  &kp PG_UP    &kp HOME    &kp UP       &kp END       &kp PG_DN    &trans
@@ -315,7 +315,7 @@
         &trans            &trans         &trans          &trans          &trans             &trans       &trans      &trans       &trans        &trans
             >;
 
-            display-name = "DIGIT";
+            display-name = "NUMBER";
             sensor-bindings = <&rsr_vol &rsr_trans>;
         };
 
