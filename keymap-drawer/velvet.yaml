@@ -418,11 +418,11 @@ layers:
   - $$mdi:skip-backward$$
   - {t: '$$mdi:backup-restore$$', type: bootloader}
   - {t: ▽, type: trans}
-  - '&BT_DISC'
-  - '&BT_DISC 1'
-  - '&BT_DISC 2'
-  - '&BT_DISC 3'
-  - '&BT_DISC 4'
+  - {t: BT DISC, h: '0'}
+  - {t: BT DISC, h: '1'}
+  - {t: BT DISC, h: '2'}
+  - {t: BT DISC, h: '3'}
+  - {t: BT DISC, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
