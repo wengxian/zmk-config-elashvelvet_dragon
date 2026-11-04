@@ -399,24 +399,24 @@ layers:
   - {t: '$$mdi:bluetooth-connect$$', h: '5'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - $$mdi:volume-plus$$
-  - $$mdi:volume-mute$$
-  - $$mdi:volume-minus$$
-  - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
-  - {t: ▽, type: trans}
-  - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
-  - $$mdi:volume-minus$$
-  - $$mdi:volume-mute$$
-  - $$mdi:volume-plus$$
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - $$mdi:download-circle$$
-  - $$mdi:skip-forward$$
-  - $$mdi:play-pause$$
-  - $$mdi:skip-backward$$
   - {t: '$$mdi:backup-restore$$', type: bootloader}
+  - $$mdi:volume-plus$$
+  - $$mdi:volume-mute$$
+  - $$mdi:volume-minus$$
+  - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
+  - {t: ▽, type: trans}
+  - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
+  - $$mdi:volume-minus$$
+  - $$mdi:volume-mute$$
+  - $$mdi:volume-plus$$
+  - {t: '$$mdi:backup-restore$$', type: bootloader}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BT DISC, h: '4'}
+  - {t: BT DISC, h: '3'}
+  - {t: BT DISC, h: '2'}
+  - {t: BT DISC, h: '1'}
+  - {t: BT DISC, h: '0'}
   - {t: ▽, type: trans}
   - {t: BT DISC, h: '0'}
   - {t: BT DISC, h: '1'}
