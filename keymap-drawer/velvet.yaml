@@ -19,7 +19,7 @@ layers:
   - E
   - R
   - T
-  - '&macro_pvtab'
+  - '&macro_nxtab'
   - Y
   - U
   - I
@@ -45,7 +45,7 @@ layers:
   - C
   - V
   - B
-  - '&macro_nxtab'
+  - '&macro_pvtab'
   - N
   - M
   - {t: ',', s: <}
@@ -201,10 +201,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&'
+  - '%'
+  - ^
+  - {t: '`', s: '~'}
   - {t: ▽, type: trans}
   - '{'
   - '}'
@@ -214,10 +214,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - $
+  - +
+  - {t: '-', s: _}
+  - {t: ., s: '>'}
   - {t: ▽, type: trans}
   - '*'
   - _
@@ -227,10 +227,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ':'
+  - '@'
+  - '#'
+  - {t: ',', s: <}
   - {t: ▽, type: trans}
   - '!'
   - '?'
@@ -308,8 +308,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: ',', s: <}
+  - {t: ., s: '>'}
   NUMBER:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -370,8 +370,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held alternate}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: ',', s: <}
+  - {t: ., s: '>'}
   MEDIA:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -418,11 +418,11 @@ layers:
   - $$mdi:skip-backward$$
   - {t: '$$mdi:backup-restore$$', type: bootloader}
   - {t: ▽, type: trans}
-  - {t: '$$mdi:backup-restore$$', type: bootloader}
-  - $$mdi:skip-backward$$
-  - $$mdi:play-pause$$
-  - $$mdi:skip-forward$$
-  - $$mdi:download-circle$$
+  - '&BT_DISC'
+  - '&BT_DISC 1'
+  - '&BT_DISC 2'
+  - '&BT_DISC 3'
+  - '&BT_DISC 4'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
