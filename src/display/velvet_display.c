@@ -162,7 +162,7 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
             snprintf(value, sizeof(value), "USB%s", state->connected ? "" : " ?");
             break;
         case VELVET_TRANSPORT_BLE:
-            snprintf(value, sizeof(value), "BT%u%s", (unsigned)state->ble_profile + 1,
+            snprintf(value, sizeof(value), "BT PROFILE %u%s", (unsigned)state->ble_profile + 1,
                      state->connected ? "" : " ?");
             break;
         default:
