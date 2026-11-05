@@ -116,6 +116,17 @@ static void dragon(uint8_t *pixels, uint8_t frame) {
     }
 }
 
+static void dragon_right(uint8_t *pixels, uint8_t frame) {
+    const uint8_t *art = velvet_dragon_frames[frame % VELVET_DRAGON_FRAME_COUNT];
+    for (int y = 0; y < VELVET_DRAGON_HEIGHT; y++) {
+        for (int x = 0; x < VELVET_DRAGON_WIDTH; x++) {
+            if (art[y * (VELVET_DRAGON_WIDTH / 8) + x / 8] & (0x80u >> (x % 8))) {
+                pixel(pixels, x + 2, y + 15);
+            }
+        }
+    }
+}
+
 enum velvet_pointer_mode velvet_display_pointer_mode(bool scroll, bool precision) {
     return scroll ? VELVET_POINTER_SCROLL
                   : precision ? VELVET_POINTER_PRECISE : VELVET_POINTER_NORMAL;
@@ -154,7 +165,7 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
         text(pixels, 58, 3, "+", 1);
     }
     box(pixels, 2, 12, 156, 1);
-    dragon(pixels, frame);
+    
 
     if (state->central) {
         switch (state->transport) {
@@ -170,7 +181,7 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
             break;
         }
         text_right(pixels, 3, value);
-        text(pixels, 76, 19, "LAYER", 1);
+        text(pixels, 2, 19, "LAYER", 1);
         size_t length = 0;
         while (length < sizeof(state->layer_name) && state->layer_name[length]) {
             char c = state->layer_name[length];
@@ -181,12 +192,14 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
             strcpy(value, "BASE");
             length = 4;
         }
-        text(pixels, 76, 31, value, length <= 6 ? 2 : 1);
-        box(pixels, 76, 49, 80, 1);
-        text(pixels, 76, 55,
+        text(pixels, 2, 31, value, length <= 6 ? 2 : 1);
+        box(pixels, 2, 49, 80, 1);
+        text(pixels, 2, 55,
              state->pointer_mode == VELVET_POINTER_SCROLL ? "SCROLL"
              : state->pointer_mode == VELVET_POINTER_PRECISE ? "PRECISE" : "POINTER", 1);
+        dragon_right(pixels, frame);
     } else {
+        dragon(pixels, frame);
         text_right(pixels, 3, state->connected ? "LINK OK" : "NO LINK");
         // heart(pixels, 83, 20, 2);
         // heart(pixels, 138, 23 + ((frame & 1u) ? 1 : 0), 1);
