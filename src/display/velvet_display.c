@@ -121,7 +121,7 @@ static void dragon_right(uint8_t *pixels, uint8_t frame) {
     for (int y = 0; y < VELVET_DRAGON_HEIGHT; y++) {
         for (int x = 0; x < VELVET_DRAGON_WIDTH; x++) {
             if (art[y * (VELVET_DRAGON_WIDTH / 8) + x / 8] & (0x80u >> (x % 8))) {
-                pixel(pixels, x + 78, y + 15);
+                pixel(pixels, x + 88, y + 15);
             }
         }
     }
