@@ -223,7 +223,7 @@
             bindings = <
 &kp ESC        &kp N1        &kp N2        &kp N3         &kp N4         &kp N5                     &kp N6       &kp N7         &kp N8         &kp N9        &kp N0           &kp BSPC
 &kp ESC        &kp Q         &kp W         &kp E          &kp R          &kp T        &macro_nxtab  &kp Y        &kp U          &kp I          &kp O         &kp P            &kp GRAVE
-&ltkp 2 BSPC   &hrml LGUI A  &hrml LALT S  &hrml LCTRL D  &hrml LSHFT F  &kp G        &kp C_MUTE    &kp H        &hrmr LSHFT J  &hrmr LCTRL K  &hrmr LALT L  &hrmr LGUI APOS  &&ltkp 2 ENTER
+&ltkp 2 BSPC   &hrml LGUI A  &hrml LALT S  &hrml LCTRL D  &hrml LSHFT F  &kp G        &kp C_MUTE    &kp H        &hrmr LSHFT J  &hrmr LCTRL K  &hrmr LALT L  &hrmr LGUI APOS  &ltkp 2 ENTER
 &kp LSHFT      &ltkp 10 Z    &kp X         &kp C          &kp V          &kp B        &macro_pvtab  &kp N        &kp M          &kp COMMA      &kp PERIOD    &ltkp 10 SLASH   &kp SEMI
                &kp LGUI      &kp LCTRL     &ltkp 7 DEL    &ltkp 4 SPACE  &ltkp 5 TAB                &ltkp 6 DEL  &ltkp 3 BSPC   &ltkp 5 INS    &mo 8         &mo 9
             >;
