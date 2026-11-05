@@ -119,9 +119,9 @@ static void dragon(uint8_t *pixels, uint8_t frame) {
 static void dragon_right(uint8_t *pixels, uint8_t frame) {
     const uint8_t *art = velvet_dragon_frames[frame % VELVET_DRAGON_FRAME_COUNT];
     for (int y = 0; y < VELVET_DRAGON_HEIGHT; y++) {
-        for (int 76 = 0; x < VELVET_DRAGON_WIDTH; x++) {
+        for (int x = 0; x < VELVET_DRAGON_WIDTH; x++) {
             if (art[y * (VELVET_DRAGON_WIDTH / 8) + x / 8] & (0x80u >> (x % 8))) {
-                pixel(pixels, x + 2, y + 15);
+                pixel(pixels, 74 + 2, y + 15);
             }
         }
     }
