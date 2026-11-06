@@ -6,8 +6,9 @@
 #include <stddef.h>
 #include <stdio.h>
 #include <string.h>
-
 #include <zmk/hid.h>
+
+#include <dt-bindings/zmk/modifiers.h>
 
 /* --------------------------------------------------------------------- */
 /*  Tiny 5×7 bitmap alphabet – unchanged (kept for text drawing)       */
