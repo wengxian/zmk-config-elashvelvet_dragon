@@ -1,3 +1,5 @@
+// modified flipped right chibi dragon velet_display.c
+
 /* SPDX-License-Identifier: MIT */
 #include "velvet_display.h"
 #include "dragon_assets.h"
@@ -207,3 +209,4 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
         box(pixels, 76, 49, 80, 1);
         text(pixels, 76, 55, "VELET KEYBOARD", 1);
     }
+}
