@@ -67,7 +67,7 @@ static const uint8_t *glyph(char c) {
 
 static void pixel(uint8_t *pixels, int x, int y) {
     if (x >= 0 && x < VELVET_DISPLAY_WIDTH && y >= 0 && y < VELVET_DISPLAY_HEIGHT) {
-        pixels[y * VELVET_DISPLAY_STRIDE + x / 8] |= (uint8_t)(0x80u >> (x % 8));
+        pixels[y * VELVET_DISPLAY_STRIDE + (unsigned)x / 8] |= (uint8_t)(0x80u >> (unsigned)(x % 8));
     }
 }
 
@@ -124,7 +124,7 @@ static void dragon_right(uint8_t *pixels, uint8_t frame) {
         for (int x = 0; x < VELVET_DRAGON_WIDTH; x++) {
             if (art[y * (VELVET_DRAGON_WIDTH / 8) + x / 8] & (0x80u >> (x % 8))) {
                 int mirrored_x = VELVET_DRAGON_WIDTH - 1 - x;
-                pixel(pixels, 90 + mirrored_x, y + 15);
+                pixel(pixels, 94 + mirrored_x, y + 15);
             }
         }
     }
@@ -186,11 +186,12 @@ void velvet_display_render(uint8_t pixels[VELVET_DISPLAY_BUFFER_SIZE],
         text_right(pixels, 3, value);
         text(pixels, 2, 19, "LAYER", 1);
         size_t length = 0;
-        while (length < sizeof(state->layer_name) && state->layer_name[length]) {
+        while (length < (sizeof(value) - 1) && length < sizeof(state->layer_name) && state->layer_name[length]) {
             char c = state->layer_name[length];
             value[length++] = (c >= 'a' && c <= 'z') ? (char)(c - 'a' + 'A') : c;
         }
         value[length] = '\0';
+        
         if (!length) {
             strcpy(value, "BASE");
             length = 4;
