@@ -204,7 +204,7 @@ layers:
   - '&'
   - '%'
   - ^
-  - {t: '`', s: '~'}
+  - '~'
   - {t: ▽, type: trans}
   - '{'
   - '}'
@@ -406,9 +406,9 @@ layers:
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - {t: ▽, type: trans}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
-  - $$mdi:volume-minus$$
-  - $$mdi:volume-mute$$
-  - $$mdi:volume-plus$$
+  - $$mdi:skip-backward$$
+  - $$mdi:play-pause$$
+  - $$mdi:skip-forward$$
   - {t: '$$mdi:backup-restore$$', type: bootloader}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
