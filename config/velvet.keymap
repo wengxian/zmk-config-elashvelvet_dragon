@@ -325,11 +325,11 @@
 
         scroll_layer {
             bindings = <
-&trans  &trans  &trans  &trans    &trans     &trans             &trans     &trans     &trans    &trans  &trans  &trans
-&trans  &trans  &trans  &trans    &trans     &trans     &trans  &trans     &trans     &trans    &trans  &trans  &trans
-&trans  &trans  &trans  &trans    &trans     &trans     &trans  &trans     &trans     &trans    &trans  &trans  &trans
-&trans  &trans  &trans  &trans    &mkp MCLK  &mkp RCLK  &trans  &mkp RCLK  &mkp MCLK  &trans    &trans  &trans  &trans
-        &trans  &trans  &mkp MB4  &mkp MB5   &mkp LCLK          &mkp LCLK  &mkp MB4   &mkp MB5  &trans  &trans
+&trans  &trans  &trans  &trans    &trans     &trans                  &trans          &trans     &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans    &trans     &msc SCRL_UP    &trans  &msc SCRL_UP    &trans     &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans    &trans     &msc SCRL_DOWN  &trans  &msc SCRL_DOWN  &trans     &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans    &mkp MCLK  &mkp RCLK       &trans  &mkp RCLK       &mkp MCLK  &trans    &trans  &trans  &trans
+        &trans  &trans  &mkp MB4  &mkp MB5   &mkp LCLK               &mkp LCLK       &mkp MB4   &mkp MB5  &trans  &trans
             >;
 
             display-name = "SCROLL";
@@ -338,11 +338,11 @@
 
         precision_layer {
             bindings = <
-&trans  &trans  &trans  &trans    &trans     &trans             &trans     &trans     &trans    &trans  &trans  &trans
-&trans  &trans  &trans  &trans    &trans     &trans     &trans  &trans     &trans     &trans    &trans  &trans  &trans
-&trans  &trans  &trans  &trans    &trans     &trans     &trans  &trans     &trans     &trans    &trans  &trans  &trans
-&trans  &trans  &trans  &trans    &mkp MCLK  &mkp RCLK  &trans  &mkp RCLK  &mkp MCLK  &trans    &trans  &trans  &trans
-        &trans  &trans  &mkp MB4  &mkp MB5   &mkp LCLK          &mkp LCLK  &mkp MB4   &mkp MB5  &trans  &trans
+&trans  &trans  &trans  &trans    &trans     &trans                  &trans          &trans     &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans    &trans     &msc SCRL_UP    &trans  &msc SCRL_UP    &trans     &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans    &trans     &msc SCRL_DOWN  &trans  &msc SCRL_DOWN  &trans     &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans    &mkp MCLK  &mkp RCLK       &trans  &mkp RCLK       &mkp MCLK  &trans    &trans  &trans  &trans
+        &trans  &trans  &mkp MB4  &mkp MB5   &mkp LCLK               &mkp LCLK       &mkp MB4   &mkp MB5  &trans  &trans
             >;
 
             display-name = "PRECISION";
