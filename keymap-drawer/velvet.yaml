@@ -385,7 +385,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '$$mdi:backup-restore$$', type: bootloader}
+  - '&studio_unlock'
   - {t: '$$mdi:bluetooth-connect$$', h: '5'}
   - {t: '$$mdi:bluetooth-connect$$', h: '4'}
   - {t: '$$mdi:bluetooth-connect$$', h: '3'}
@@ -397,9 +397,9 @@ layers:
   - {t: '$$mdi:bluetooth-connect$$', h: '3'}
   - {t: '$$mdi:bluetooth-connect$$', h: '4'}
   - {t: '$$mdi:bluetooth-connect$$', h: '5'}
+  - '&studio_unlock'
+  - {t: ▽, type: trans}
   - {t: '$$mdi:backup-restore$$', type: bootloader}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - $$mdi:skip-backward$$
   - $$mdi:play-pause$$
   - $$mdi:skip-forward$$
@@ -409,7 +409,7 @@ layers:
   - $$mdi:skip-backward$$
   - $$mdi:play-pause$$
   - $$mdi:skip-forward$$
-  - {t: ▽, type: trans}
+  - {t: '$$mdi:backup-restore$$', type: bootloader}
   - {t: ▽, type: trans}
   - $$mdi:download-circle$$
   - {t: BT DISC, h: '4'}
