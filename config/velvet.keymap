@@ -1,3 +1,6 @@
+#define ZMK_POINTING_DEFAULT_MOVE_VAL 1200
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 25
+
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <input/processors.dtsi>
 #include <behaviors/runtime-sensor-rotate.dtsi>
@@ -9,9 +12,6 @@
 #include <dt-bindings/zmk/pointing.h>
 #include "velvet-layers.h"
 #include "velvet-pointer.dtsi"
-
-#define ZMK_POINTING_DEFAULT_MOVE_VAL 1200
-#define ZMK_POINTING_DEFAULT_SCRL_VAL 25
 
 &mmv_input_listener { input-processors = <&zip_xy_scaler 2 1>; };
 
