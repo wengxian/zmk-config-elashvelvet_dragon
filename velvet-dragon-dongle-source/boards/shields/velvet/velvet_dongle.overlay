@@ -1,0 +1,37 @@
+#include "velvet-transform.dtsi"
+#include "trackball-split.dtsi"
+#include "trackball-listener.dtsi"
+
+/ {
+    chosen {
+        zmk,kscan = &mock_kscan;
+        zmk,physical-layout = &velvet_layout;
+        zephyr,display = &dongle_oled;
+    };
+
+    mock_kscan: kscan {
+        compatible = "zmk,kscan-mock";
+        rows = <0>;
+        columns = <0>;
+        events = <0>;
+    };
+};
+
+&xiao_i2c {
+    status = "okay";
+
+    dongle_oled: oled@3c {
+        compatible = "sinowealth,sh1106";
+        reg = <0x3c>;
+        width = <128>;
+        height = <64>;
+        segment-offset = <2>;
+        page-offset = <0>;
+        display-offset = <0>;
+        multiplex-ratio = <63>;
+        segment-remap;
+        com-invdir;
+        prechargep = <0x22>;
+        ready-time-ms = <10>;
+    };
+};

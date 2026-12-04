@@ -1,0 +1,17 @@
+file_format: "1"
+id: velvet
+name: Velvet
+type: shield
+url:
+requires:
+  - pro_micro
+features:
+  - keys
+  - trackball
+  - nice_view
+outputs:
+  - usb
+  - ble
+siblings:
+  - velvet_left
+  - velvet_right

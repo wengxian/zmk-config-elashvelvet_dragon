@@ -1,0 +1,41 @@
+# Copyright (c) 2020 The ZMK Contributors
+# SPDX-License-Identifier: MIT
+
+if SHIELD_VELVET_LEFT || SHIELD_VELVET_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif
+
+# ZMK 4.1: BOARD_ENABLE_DCDC* Kconfig options are gone. Use &reg0 / &reg1
+# in the board's .dts instead — see ZMK 4.1 migration guide section 11.5.3.
+
+if ZMK_BACKLIGHT
+
+config PWM
+    default y
+
+config LED_PWM
+    default y
+
+endif # ZMK_BACKLIGHT
+
+if SHIELD_VELVET_DONGLE
+
+config ZMK_SPLIT
+    default y
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+    default 2
+
+config BT_MAX_CONN
+    default 7
+
+config BT_MAX_PAIRED
+    default 7
+
+endif
